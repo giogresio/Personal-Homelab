@@ -43,7 +43,7 @@ The goal of this project is to develop hands-on experience with enterprise netwo
 # Possible Future Improvements
 
 - Reverse Proxy
-- netflow tracker
+- netflow collector 
 - Jump server 
 - Automated Backups
 - Certificate Management
