@@ -43,6 +43,8 @@ The goal of this project is to develop hands-on experience with enterprise netwo
 # Possible Future Improvements
 
 - Reverse Proxy
+- portainer
+- vulnrability analyzer
 - netflow collector 
 - Jump server 
 - Automated Backups
