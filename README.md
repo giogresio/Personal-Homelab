@@ -43,11 +43,9 @@ The goal of this project is to develop hands-on experience with enterprise netwo
 # Possible Future Improvements
 
 - Reverse Proxy
-- Cloudflare Tunnel
-- WireGuard VPN
-- Zabbix Monitoring
+- netflow tracker
+- Jump server 
 - Automated Backups
-- High Availability
 - Certificate Management
 
 ---
